@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cockatrice_deck version="1">
+    <deckname></deckname>
+    <comments></comments>
+    <zone name="main">
+        <card number="1" name="Karona, False God"/>
+        <card number="1" name="Incriminating Impetus"/>
+        <card number="1" name="Vow of Flight"/>
+        <card number="1" name="Vow of Wildness"/>
+        <card number="1" name="Vow of Malice"/>
+        <card number="1" name="Vow of Torment"/>
+        <card number="1" name="Psychic Impetus"/>
+        <card number="1" name="Shiny Impetus"/>
+        <card number="1" name="Predatory Impetus"/>
+        <card number="1" name="Parasitic Impetus"/>
+        <card number="1" name="The Sound of Drums"/>
+        <card number="1" name="Farseek"/>
+        <card number="1" name="Cultivate"/>
+        <card number="1" name="Propaganda"/>
+        <card number="1" name="Ghostly Prison"/>
+        <card number="1" name="Agitator Ant"/>
+        <card number="1" name="Windborn Muse"/>
+        <card number="1" name="Command Tower"/>
+        <card number="4" name="Swamp"/>
+        <card number="5" name="Island"/>
+        <card number="5" name="Mountain"/>
+        <card number="5" name="Forest"/>
+        <card number="1" name="Chromatic Orrery"/>
+        <card number="1" name="Chromatic Lantern"/>
+        <card number="1" name="Birds of Paradise"/>
+        <card number="1" name="Dryad of the Ilysian Grove"/>
+        <card number="1" name="Marisi, Breaker of the Coil"/>
+        <card number="1" name="Crystal Quarry"/>
+        <card number="1" name="Timeless Lotus"/>
+        <card number="1" name="Mana Confluence"/>
+        <card number="1" name="City of Brass"/>
+        <card number="1" name="Homeward Path"/>
+        <card number="1" name="Bothersome Quasit"/>
+        <card number="1" name="Humble Defector"/>
+        <card number="1" name="Rampant Growth"/>
+        <card number="1" name="Disrupt Decorum"/>
+        <card number="1" name="Taunt from the Rampart"/>
+        <card number="1" name="Demonic Tutor"/>
+        <card number="1" name="Scheming Symmetry"/>
+        <card number="1" name="Retether"/>
+        <card number="1" name="Resurgent Belief"/>
+        <card number="1" name="Norn's Annex"/>
+        <card number="1" name="Howling Mine"/>
+        <card number="1" name="Font of Mythos"/>
+        <card number="1" name="Armadillo Cloak"/>
+        <card number="1" name="Gift of Orzhova"/>
+        <card number="1" name="Gift of Immortality"/>
+        <card number="1" name="Duelist's Heritage"/>
+        <card number="1" name="Smothering Tithe"/>
+        <card number="1" name="Rhystic Study"/>
+        <card number="1" name="Curse of Bloodletting"/>
+        <card number="1" name="Curse of Opulence"/>
+        <card number="1" name="Shield of the Oversoul"/>
+        <card number="1" name="Aqueous Form"/>
+        <card number="1" name="Rites of Flourishing"/>
+        <card number="1" name="Sigil of the Empty Throne"/>
+        <card number="1" name="Dictate of the Twin Gods"/>
+        <card number="1" name="Dictate of Kruphix"/>
+        <card number="1" name="Hall of Heliod's Generosity"/>
+        <card number="1" name="Temple of the False God"/>
+        <card number="1" name="Rogue's Passage"/>
+        <card number="1" name="Cascading Cataracts"/>
+        <card number="4" name="Plains"/>
+        <card number="1" name="Dictate of Karametra"/>
+        <card number="1" name="Sol Ring"/>
+        <card number="1" name="Arcane Signet"/>
+        <card number="1" name="Decanter of Endless Water"/>
+        <card number="1" name="Darksteel Plate"/>
+        <card number="1" name="Indestructibility"/>
+        <card number="1" name="Flickerform"/>
+        <card number="1" name="Tale's End"/>
+        <card number="1" name="Stifle"/>
+        <card number="1" name="Disallow"/>
+        <card number="1" name="Hull Breach"/>
+        <card number="1" name="Artifact Mutation"/>
+        <card number="1" name="Reliquary Tower"/>
+        <card number="1" name="Elixir of Immortality"/>
+        <card number="1" name="Ethereal Armor"/>
+        <card number="1" name="Case of the Shattered Pact"/>
+        <card number="1" name="Warmonger Hellkite"/>
+        <card number="1" name="Wayfarer's Bauble"/>
+        <card number="1" name="Grand Melee"/>
+        <card number="1" name="Invasion Plans"/>
+        <card number="1" name="Goblin War Drums"/>
+        <card number="1" name="Fog"/>
+        <card number="1" name="Helm of the Gods"/>
+        <card number="1" name="Sage's Reverie"/>
+        <card number="1" name="Kor Spiritdancer"/>
+        <card number="1" name="Soul's Fire"/>
+        <card number="1" name="Soul's Might"/>
+        <card number="1" name="Maze of Ith"/>
+        <card number="1" name="Safe Passage"/>
+        <card number="1" name="Fog Bank"/>
+        <card number="1" name="Ghostly Possession"/>
+    </zone>
+</cockatrice_deck>

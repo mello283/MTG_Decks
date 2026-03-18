@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cockatrice_deck version="1">
+    <deckname></deckname>
+    <comments></comments>
+    <zone name="main">
+        <card number="1" name="Idol of Oblivion"/>
+        <card number="1" name="Shamanic Revelation"/>
+        <card number="1" name="Evolving Wilds"/>
+        <card number="1" name="Harvest Season"/>
+        <card number="9" name="Forest"/>
+        <card number="1" name="Sol Ring"/>
+        <card number="1" name="Avenger of Zendikar"/>
+        <card number="1" name="Cryptolith Rite"/>
+        <card number="1" name="Halo Fountain"/>
+        <card number="1" name="Song of Freyalise"/>
+        <card number="1" name="Cathars' Crusade"/>
+        <card number="1" name="Soul Warden"/>
+        <card number="1" name="Rogue's Passage"/>
+        <card number="1" name="Secure the Wastes"/>
+        <card number="1" name="Roc Egg"/>
+        <card number="1" name="Kazandu Tuskcaller"/>
+        <card number="1" name="Abundant Harvest"/>
+        <card number="10" name="Plains"/>
+        <card number="1" name="Command Tower"/>
+        <card number="1" name="Storm the Citadel"/>
+        <card number="1" name="Druids' Repository"/>
+        <card number="1" name="Rishkar's Expertise"/>
+        <card number="1" name="Myriad Landscape"/>
+        <card number="1" name="Ajani, Strength of the Pride"/>
+        <card number="1" name="Altar of Dementia"/>
+        <card number="1" name="Unexplained Absence"/>
+        <card number="1" name="Ohran Frostfang"/>
+        <card number="1" name="Foundry of the Consuls"/>
+        <card number="1" name="Selesnya Evangel"/>
+        <card number="1" name="Monstrous Onslaught"/>
+        <card number="1" name="Predatory Rampage"/>
+        <card number="1" name="Predator's Rapport"/>
+        <card number="1" name="Lay of the Land"/>
+        <card number="1" name="Sakura-Tribe Elder"/>
+        <card number="1" name="Abundance"/>
+        <card number="1" name="Divine Visitation"/>
+        <card number="1" name="Strixhaven Stadium"/>
+        <card number="1" name="Swiftfoot Boots"/>
+        <card number="1" name="Grove of the Guardian"/>
+        <card number="1" name="Intangible Virtue"/>
+        <card number="1" name="Sylvan Offering"/>
+        <card number="1" name="Kodama's Reach"/>
+        <card number="1" name="Ecologist's Terrarium"/>
+        <card number="1" name="Voice of Resurgence"/>
+        <card number="1" name="The Book of Exalted Deeds"/>
+        <card number="1" name="Gargoyle Castle"/>
+        <card number="1" name="Second Harvest"/>
+        <card number="1" name="Traverse the Outlands"/>
+        <card number="1" name="Camaraderie"/>
+        <card number="1" name="Skullclamp"/>
+        <card number="1" name="Anointed Procession"/>
+        <card number="1" name="Mirrorpool"/>
+        <card number="1" name="Roiling Regrowth"/>
+        <card number="1" name="Lotus Cobra"/>
+        <card number="1" name="Beast Within"/>
+        <card number="1" name="Throne of the God-Pharaoh"/>
+        <card number="1" name="Season of Growth"/>
+        <card number="1" name="Soul's Majesty"/>
+        <card number="1" name="Rampant Growth"/>
+        <card number="1" name="Trostani, Selesnya's Voice"/>
+        <card number="1" name="Temple of Plenty"/>
+        <card number="1" name="Reclamation Sage"/>
+        <card number="1" name="Reliquary Tower"/>
+        <card number="1" name="Essence Warden"/>
+        <card number="1" name="Beastmaster Ascension"/>
+        <card number="1" name="Hornet Nest"/>
+        <card number="1" name="Parallel Lives"/>
+        <card number="1" name="Growing Rites of Itlimoc"/>
+        <card number="1" name="Dryad Arbor"/>
+        <card number="1" name="Terramorphic Expanse"/>
+        <card number="1" name="Elemental Bond"/>
+        <card number="1" name="Overwhelming Stampede"/>
+        <card number="1" name="Elixir of Immortality"/>
+        <card number="1" name="Increasing Devotion"/>
+        <card number="1" name="Lightning Greaves"/>
+        <card number="1" name="Sungrass Prairie"/>
+        <card number="1" name="Primal Vigor"/>
+        <card number="1" name="Sundering Growth"/>
+        <card number="1" name="Fresh Meat"/>
+        <card number="1" name="Queen Allenal of Ruadach"/>
+        <card number="1" name="Saltcrusted Steppe"/>
+        <card number="1" name="A Killer Among Us"/>
+        <card number="1" name="Rite of Harmony"/>
+    </zone>
+    <zone name="tokens">
+        <card number="1" name="Thopter Token"/>
+    </zone>
+</cockatrice_deck>

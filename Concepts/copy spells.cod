@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cockatrice_deck version="1">
+    <deckname></deckname>
+    <comments></comments>
+    <zone name="main">
+        <card number="1" name="Kalamax, the Stormsire"/>
+        <card number="1" name="Reiterate"/>
+        <card number="1" name="Narset's Reversal"/>
+        <card number="1" name="Lucky Clover"/>
+    </zone>
+</cockatrice_deck>

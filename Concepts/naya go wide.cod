@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cockatrice_deck version="1">
+    <deckname></deckname>
+    <comments></comments>
+    <zone name="main">
+        <card number="1" name="Gahiji, Honored One"/>
+        <card number="1" name="Druids' Repository"/>
+        <card number="1" name="Gleam of Battle"/>
+        <card number="1" name="Bronzebeak Moa"/>
+        <card number="1" name="Cathars' Crusade"/>
+        <card number="1" name="Avenger of Zendikar"/>
+        <card number="1" name="Tilonalli's Summoner"/>
+        <card number="1" name="Might of the Masses"/>
+        <card number="1" name="Overrun"/>
+        <card number="1" name="Overwhelming Stampede"/>
+        <card number="1" name="Goblin War Drums"/>
+        <card number="1" name="Secure the Wastes"/>
+        <card number="1" name="Rapacious One"/>
+        <card number="1" name="Coat of Arms"/>
+        <card number="1" name="Shield of the Avatar"/>
+        <card number="1" name="Ajani, Strength of the Pride"/>
+        <card number="1" name="Divine Visitation"/>
+        <card number="1" name="Angelic Chorus"/>
+        <card number="1" name="Intangible Virtue"/>
+        <card number="1" name="Craterhoof Behemoth"/>
+        <card number="1" name="God-Eternal Rhonas"/>
+        <card number="1" name="Dogpile"/>
+        <card number="1" name="Raid Bombardment"/>
+        <card number="1" name="Warstorm Surge"/>
+        <card number="1" name="Impact Tremors"/>
+        <card number="1" name="Geist-Honored Monk"/>
+        <card number="1" name="Harvest Season"/>
+        <card number="1" name="Aura Shards"/>
+        <card number="1" name="Battle Hymn"/>
+        <card number="1" name="Massive Raid"/>
+        <card number="1" name="Anointed Procession"/>
+        <card number="1" name="Parallel Lives"/>
+        <card number="1" name="Doubling Season"/>
+        <card number="1" name="Path of Bravery"/>
+        <card number="11" name="Plains"/>
+        <card number="11" name="Mountain"/>
+        <card number="11" name="Forest"/>
+        <card number="1" name="Sphere of Safety"/>
+        <card number="1" name="Crawlspace"/>
+        <card number="1" name="Ghostly Prison"/>
+        <card number="1" name="Aurification"/>
+        <card number="1" name="Throne of the God-Pharaoh"/>
+        <card number="1" name="Voice of Resurgence"/>
+        <card number="1" name="Xenagos, the Reveler"/>
+        <card number="1" name="Second Harvest"/>
+        <card number="1" name="Akroma's Memorial"/>
+        <card number="1" name="Death's Presence"/>
+        <card number="1" name="Naya Charm"/>
+        <card number="1" name="Eternal Witness"/>
+        <card number="1" name="Nature's Spiral"/>
+        <card number="1" name="Regrowth"/>
+        <card number="1" name="Recollect"/>
+        <card number="1" name="Road of Return"/>
+        <card number="1" name="Sylvan Offering"/>
+        <card number="1" name="Ghired's Belligerence"/>
+        <card number="1" name="Assemble the Legion"/>
+        <card number="1" name="Artifact Mutation"/>
+        <card number="1" name="Beastmaster Ascension"/>
+        <card number="1" name="Sakura-Tribe Elder"/>
+        <card number="1" name="Rampant Growth"/>
+        <card number="1" name="Traveler's Amulet"/>
+        <card number="1" name="Wayfarer's Bauble"/>
+        <card number="1" name="Mana Geyser"/>
+        <card number="1" name="Iroas, God of Victory"/>
+        <card number="1" name="Hellrider"/>
+        <card number="1" name="Murder Investigation"/>
+        <card number="1" name="Soul's Attendant"/>
+        <card number="1" name="Essence Warden"/>
+        <card number="1" name="Soul Warden"/>
+        <card number="1" name="Awakening Zone"/>
+        <card number="1" name="Bedlam"/>
+        <card number="1" name="Dragonlair Spider"/>
+        <card number="1" name="In the Web of War"/>
+        <card number="1" name="Rubblebelt Raiders"/>
+        <card number="1" name="Arachnogenesis"/>
+        <card number="1" name="Dragonmaster Outcast"/>
+        <card number="1" name="Darien, King of Kjeldor"/>
+        <card number="1" name="Increasing Devotion"/>
+        <card number="1" name="Five-Alarm Fire"/>
+        <card number="1" name="Cloudshift"/>
+        <card number="1" name="Eerie Interlude"/>
+        <card number="1" name="Congregate"/>
+        <card number="1" name="Goldnight Redeemer"/>
+    </zone>
+</cockatrice_deck>

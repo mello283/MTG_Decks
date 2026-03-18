@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cockatrice_deck version="1">
+    <deckname>Prossh token aristocrat</deckname>
+    <comments>Sac creatures to attack for more damage or reach a win con</comments>
+    <zone name="main">
+        <card number="1" name="Prossh, Skyraider of Kher"/>
+        <card number="1" name="Xenagos, the Reveler"/>
+        <card number="1" name="Khalni Garden"/>
+        <card number="1" name="Golgari Rot Farm"/>
+        <card number="1" name="Woodland Cemetery"/>
+        <card number="1" name="Black Market"/>
+        <card number="1" name="Hull Breach"/>
+        <card number="1" name="Rakdos Carnarium"/>
+        <card number="1" name="Stomping Ground"/>
+        <card number="1" name="Sylvan Ranger"/>
+        <card number="5" name="Swamp"/>
+        <card number="2" name="Mountain"/>
+        <card number="3" name="Forest"/>
+        <card number="1" name="Sakura-Tribe Elder"/>
+        <card number="1" name="Sol Ring"/>
+        <card number="1" name="Phyresis"/>
+        <card number="1" name="Artifact Mutation"/>
+        <card number="1" name="Putrefy"/>
+        <card number="1" name="Temple of Malady"/>
+        <card number="1" name="Endrek Sahr, Master Breeder"/>
+        <card number="1" name="Dragonskull Summit"/>
+        <card number="1" name="Gilded Lotus"/>
+        <card number="1" name="Mizzium Mortars"/>
+        <card number="1" name="Kher Keep"/>
+        <card number="1" name="Whisper, Blood Liturgist"/>
+        <card number="1" name="Doomed Necromancer"/>
+        <card number="1" name="Rockfall Vale"/>
+        <card number="1" name="Deathbringer Thoctar"/>
+        <card number="1" name="Rhythm of the Wild"/>
+        <card number="1" name="Phyrexian Reclamation"/>
+        <card number="1" name="Prowler's Helm"/>
+        <card number="1" name="Fling"/>
+        <card number="1" name="Exhume"/>
+        <card number="1" name="Farseek"/>
+        <card number="1" name="Caravan Vigil"/>
+        <card number="1" name="Jarad's Orders"/>
+        <card number="1" name="Essence Warden"/>
+        <card number="1" name="Dictate of Erebos"/>
+        <card number="1" name="Kessig Wolf Run"/>
+        <card number="1" name="Final Vengeance"/>
+        <card number="1" name="Grave Pact"/>
+        <card number="1" name="Wound Reflection"/>
+        <card number="1" name="Evolutionary Leap"/>
+        <card number="1" name="Fauna Shaman"/>
+        <card number="1" name="Tainted Strike"/>
+        <card number="1" name="Blood Crypt"/>
+        <card number="1" name="Sylvan Might"/>
+        <card number="1" name="Kodama's Reach"/>
+        <card number="1" name="Rogue's Passage"/>
+        <card number="1" name="Rapacious One"/>
+        <card number="1" name="Evolving Wilds"/>
+        <card number="1" name="Havoc Festival"/>
+        <card number="1" name="Grow from the Ashes"/>
+        <card number="1" name="Krosan Grip"/>
+        <card number="1" name="Champion of Lambholt"/>
+        <card number="1" name="Skarrg, the Rage Pits"/>
+        <card number="1" name="Signal the Clans"/>
+        <card number="1" name="Blood Artist"/>
+        <card number="1" name="Spire Garden"/>
+        <card number="1" name="Quietus Spike"/>
+        <card number="1" name="Skullclamp"/>
+        <card number="1" name="Gruul Turf"/>
+        <card number="1" name="Mage Slayer"/>
+        <card number="1" name="Rootbound Crag"/>
+        <card number="1" name="Triumph of the Hordes"/>
+        <card number="1" name="Bower Passage"/>
+        <card number="1" name="Diabolic Revelation"/>
+        <card number="1" name="Viscera Seer"/>
+        <card number="1" name="Butcher of Malakir"/>
+        <card number="1" name="Westvale Abbey"/>
+        <card number="1" name="Darksteel Ingot"/>
+        <card number="1" name="Meren of Clan Nel Toth"/>
+        <card number="1" name="Command Tower"/>
+        <card number="1" name="Mob Rule"/>
+        <card number="1" name="Sprouting Thrinax"/>
+        <card number="1" name="Ghoulcaller Gisa"/>
+        <card number="1" name="Diabolic Intent"/>
+        <card number="1" name="Tragic Slip"/>
+        <card number="1" name="Ashnod's Altar"/>
+        <card number="1" name="Wooded Foothills"/>
+        <card number="1" name="Terramorphic Expanse"/>
+        <card number="1" name="Blighted Woodland"/>
+        <card number="1" name="Victimize"/>
+        <card number="1" name="Savage Lands"/>
+        <card number="1" name="Genesis"/>
+        <card number="1" name="Final Parting"/>
+        <card number="1" name="Pentad Prism"/>
+        <card number="1" name="Cryptolith Rite"/>
+        <card number="1" name="Avenger of Zendikar"/>
+        <card number="1" name="Greed"/>
+        <card number="1" name="Jund Panorama"/>
+        <card number="1" name="Blooming Marsh"/>
+        <card number="1" name="Whispersilk Cloak"/>
+    </zone>
+    <zone name="side">
+        <card number="2" name="Swamp"/>
+    </zone>
+</cockatrice_deck>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cockatrice_deck version="1">
+    <deckname></deckname>
+    <comments></comments>
+    <zone name="main">
+        <card number="4" name="Slippery Bogle"/>
+        <card number="4" name="Gladecover Scout"/>
+        <card number="4" name="Glistener Elf"/>
+        <card number="2" name="Gift of Orzhova"/>
+        <card number="3" name="Aura Gnarlid"/>
+        <card number="4" name="Ethereal Armor"/>
+        <card number="4" name="Kor Spiritdancer"/>
+        <card number="4" name="Temple Garden"/>
+        <card number="4" name="Sunpetal Grove"/>
+        <card number="3" name="Forest"/>
+        <card number="4" name="Plains"/>
+        <card number="3" name="Keen Sense"/>
+        <card number="2" name="Spirit Mantle"/>
+        <card number="2" name="Paradise Druid"/>
+        <card number="2" name="Rancor"/>
+        <card number="1" name="Dryad Arbor"/>
+        <card number="2" name="Spider Umbra"/>
+        <card number="4" name="Windswept Heath"/>
+        <card number="2" name="Daybreak Coronet"/>
+        <card number="2" name="Unflinching Courage"/>
+    </zone>
+    <zone name="side">
+        <card number="2" name="Leyline of Sanctity"/>
+        <card number="2" name="Sphere of Safety"/>
+        <card number="2" name="Brave the Sands"/>
+        <card number="2" name="Pithing Needle"/>
+        <card number="2" name="Retether"/>
+        <card number="2" name="Fog"/>
+        <card number="2" name="Gaddock Teeg"/>
+        <card number="1" name="Spellskite"/>
+        <card number="2" name="Paradise Druid"/>
+    </zone>
+</cockatrice_deck>
