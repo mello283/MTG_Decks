@@ -1,7 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <cockatrice_deck version="1">
+    <lastLoadedTimestamp>Sun Mar 22 19:00:01 2026</lastLoadedTimestamp>
     <deckname>5 color gates child of alara</deckname>
+    <bannerCard providerId=""></bannerCard>
     <comments>win by blowing up shit until you get your gate count up</comments>
+    <tags/>
     <zone name="main">
         <card number="1" name="Child of Alara"/>
         <card number="1" name="Boros Guildgate"/>

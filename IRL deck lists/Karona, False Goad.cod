@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cockatrice_deck version="1">
+    <deckname></deckname>
+    <comments></comments>
+    <zone name="main">
+        <card number="1" name="Karona, False God"/>
+        <card number="1" name="Isochron Scepter"/>
+        <card number="1" name="Keep Watch"/>
+        <card number="4" name="Plains"/>
+        <card number="1" name="Growth Spiral"/>
+        <card number="1" name="Cut of the Profits"/>
+        <card number="1" name="Enchanted Evening"/>
+        <card number="1" name="Pull from Tomorrow"/>
+        <card number="1" name="Caravan Vigil"/>
+        <card number="1" name="Ghostly Prison"/>
+        <card number="1" name="Bane of Progress"/>
+        <card number="1" name="Axgard Armory"/>
+        <card number="1" name="Incriminating Impetus"/>
+        <card number="1" name="Sakura-Tribe Elder"/>
+        <card number="1" name="Dawn Charm"/>
+        <card number="1" name="Copy Enchantment"/>
+        <card number="1" name="Terramorphic Expanse"/>
+        <card number="1" name="Public Enemy"/>
+        <card number="1" name="Exotic Orchard"/>
+        <card number="3" name="Island"/>
+        <card number="1" name="Command Tower"/>
+        <card number="1" name="Maximum Carnage"/>
+        <card number="1" name="Shiny Impetus"/>
+        <card number="1" name="Evolving Wilds"/>
+        <card number="1" name="Acquired Mutation"/>
+        <card number="1" name="Mesa Enchantress"/>
+        <card number="5" name="Forest"/>
+        <card number="1" name="Sphere of Safety"/>
+        <card number="1" name="Fog"/>
+        <card number="1" name="Hunter's Prowess"/>
+        <card number="1" name="Retrieve"/>
+        <card number="1" name="Portcullis"/>
+        <card number="1" name="Kros, Defense Contractor"/>
+        <card number="1" name="Haze of Pollen"/>
+        <card number="4" name="Mountain (a)"/>
+        <card number="1" name="Ragged Veins"/>
+        <card number="1" name="Ecologist's Terrarium"/>
+        <card number="1" name="Reclaim"/>
+        <card number="1" name="Respite"/>
+        <card number="1" name="Brokers Hideout"/>
+        <card number="1" name="Tainted Strike"/>
+        <card number="1" name="Windborn Muse"/>
+        <card number="1" name="Hot Pursuit"/>
+        <card number="1" name="Lull"/>
+        <card number="1" name="Rogue's Gloves"/>
+        <card number="1" name="Blighted Woodland"/>
+        <card number="1" name="Collector's Vault"/>
+        <card number="1" name="The Aetherspark"/>
+        <card number="1" name="Borrowing 100,000 Arrows"/>
+        <card number="1" name="Temple of Enlightenment"/>
+        <card number="3" name="Swamp"/>
+        <card number="1" name="Arcane Signet"/>
+        <card number="1" name="Riverglide Pathway"/>
+        <card number="1" name="Psychic Impetus"/>
+        <card number="1" name="Deserted Beach"/>
+        <card number="1" name="Predatory Impetus"/>
+        <card number="1" name="Infiltration Lens"/>
+        <card number="1" name="Kardur, Doomscourge"/>
+        <card number="1" name="Dreamroot Cascade"/>
+        <card number="1" name="Disrupt Decorum"/>
+        <card number="1" name="Kitt Kanto, Mayhem Diva"/>
+        <card number="1" name="Elite Arcanist"/>
+        <card number="1" name="Final Parting"/>
+        <card number="1" name="Regrowth"/>
+        <card number="1" name="Vampiric Link"/>
+        <card number="1" name="Cragcrown Pathway"/>
+        <card number="1" name="Spiteful Shadows"/>
+        <card number="1" name="Sanctum Weaver"/>
+        <card number="1" name="Gift of Immortality"/>
+        <card number="1" name="Mirrormade"/>
+        <card number="1" name="Cultivate"/>
+        <card number="1" name="Calming Verse"/>
+        <card number="1" name="Vibrant Cityscape"/>
+        <card number="1" name="Traveler's Amulet"/>
+        <card number="1" name="Enchantress's Presence"/>
+        <card number="1" name="Escape Tunnel"/>
+        <card number="1" name="Reap"/>
+        <card number="1" name="Learn from the Past"/>
+        <card number="1" name="Temple of the False God"/>
+        <card number="1" name="Parasitic Impetus"/>
+        <card number="1" name="Tatyova, Benthic Druid"/>
+        <card number="1" name="Ghoulish Impetus"/>
+        <card number="1" name="Fabled Passage"/>
+        <card number="1" name="Homeward Path"/>
+        <card number="1" name="Sol Ring"/>
+        <card number="1" name="Mystic Retrieval"/>
+    </zone>
+</cockatrice_deck>

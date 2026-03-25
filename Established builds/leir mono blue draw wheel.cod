@@ -1,19 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <cockatrice_deck version="1">
+    <lastLoadedTimestamp>Tue Mar 24 22:23:05 2026</lastLoadedTimestamp>
     <deckname></deckname>
+    <bannerCard providerId=""></bannerCard>
     <comments></comments>
+    <tags/>
     <zone name="main">
         <card number="1" name="Lier, Disciple of the Drowned"/>
         <card number="26" name="Island (a)"/>
         <card number="1" name="Geier Reach Sanitarium"/>
         <card number="1" name="Gush"/>
         <card number="1" name="Aetherize"/>
-        <card number="1" name="Sol Ring"/>
         <card number="1" name="Time Stretch"/>
         <card number="1" name="Curse of the Swine"/>
         <card number="1" name="Boomerang"/>
         <card number="1" name="Mysterious Tome"/>
-        <card number="1" name="Pull from Tomorrow"/>
         <card number="1" name="Isolated Watchtower"/>
         <card number="1" name="Platinum Angel"/>
         <card number="1" name="Time Stop"/>
@@ -23,12 +24,10 @@
         <card number="1" name="Armillary Sphere"/>
         <card number="1" name="Time Warp"/>
         <card number="1" name="Cyclonic Rift"/>
-        <card number="1" name="Kraken's Eye"/>
         <card number="1" name="Relearn"/>
         <card number="1" name="Sapphire Medallion"/>
         <card number="1" name="Polymorphist's Jest"/>
         <card number="1" name="Introduction to Annihilation"/>
-        <card number="1" name="Shark Typhoon"/>
         <card number="1" name="Flux"/>
         <card number="1" name="Mage-Ring Network"/>
         <card number="1" name="Laboratory Maniac"/>
@@ -38,12 +37,10 @@
         <card number="1" name="Study Hall"/>
         <card number="1" name="Snap"/>
         <card number="1" name="Homunculus Horde"/>
-        <card number="1" name="Starwinder"/>
         <card number="1" name="Windfall"/>
         <card number="1" name="Capsize"/>
         <card number="1" name="Blue Sun's Zenith"/>
         <card number="1" name="Matzalantli, the Great Door"/>
-        <card number="1" name="Ominous Seas"/>
         <card number="1" name="Catalyst Stone"/>
         <card number="1" name="Sky Diamond"/>
         <card number="1" name="Ponder"/>
@@ -55,8 +52,6 @@
         <card number="1" name="Myriad Landscape"/>
         <card number="1" name="Talrand, Sky Summoner"/>
         <card number="1" name="Jace's Archivist"/>
-        <card number="1" name="Venser's Journal"/>
-        <card number="1" name="Staff of the Mind Magus"/>
         <card number="1" name="Merfolk Looter"/>
         <card number="1" name="Castle Vantress"/>
         <card number="1" name="Wayfarer's Bauble"/>
@@ -65,18 +60,26 @@
         <card number="1" name="Feldon's Cane"/>
         <card number="1" name="Murmuring Mystic"/>
         <card number="1" name="Said // Done"/>
-        <card number="1" name="Finale of Revelation"/>
         <card number="1" name="Geth's Grimoire"/>
         <card number="1" name="Traveler's Amulet"/>
         <card number="1" name="Thassa's Oracle"/>
         <card number="1" name="Dictate of Kruphix"/>
-        <card number="1" name="Moonring Mirror"/>
         <card number="1" name="Metallurgic Summonings"/>
         <card number="1" name="Tolarian Winds"/>
         <card number="1" name="Coral Atoll"/>
         <card number="1" name="Devastation Tide"/>
         <card number="1" name="Elixir of Immortality"/>
         <card number="1" name="Blighted Cataract"/>
-        <card number="1" name="Mind Spring"/>
+        <card number="1" name="Mindbreak Trap" setShortName="MAR" collectorNumber="11" uuid="75b75aaf-499d-47b0-ab6d-873240b641b2"/>
+        <card number="1" name="Imprisoned in the Moon" setShortName="FDN" collectorNumber="156" uuid="ee28e147-6622-4399-a314-c14a5c912dd0"/>
+        <card number="1" name="Pongify" setShortName="M3C" collectorNumber="190" uuid="cb504714-b034-4938-93ad-7cb2ae320829"/>
+        <card number="1" name="Summary Dismissal" setShortName="INR" collectorNumber="88" uuid="91b51351-d4ea-4bf8-aa43-29e71cd01819"/>
+        <card number="1" name="Decanter of Endless Water" setShortName="CLB" collectorNumber="309" uuid="518bbc36-58ea-44c4-a857-75a3aff058f5"/>
+        <card number="1" name="Sol Ring" setShortName="BLC" collectorNumber="129" uuid="fff440c0-7e6a-46c2-9989-f1b5af20fd44"/>
+        <card number="1" name="Arcane Signet" setShortName="BLC" collectorNumber="127" uuid="28180667-cc1e-4f64-9a69-00425ef85ba0"/>
+        <card number="1" name="Gilded Lotus" setShortName="BLC" collectorNumber="271" uuid="725cb5db-d4b6-453b-9a10-4ab7d98e1023"/>
+        <card number="1" name="Noggle the Mind" setShortName="ECL" collectorNumber="60" uuid="076c0ac1-722e-49ef-b815-ace210069972"/>
+        <card number="1" name="Frogify" setShortName="PLST" collectorNumber="2XM-52" uuid="276d69a1-4b13-47c6-8ae1-d8d6ad62a409"/>
+        <card number="1" name="Unable to Scream" setShortName="DSK" collectorNumber="78" uuid="7c59e0cd-10a8-4a32-9c0a-a2c6ef1ed9a6"/>
     </zone>
 </cockatrice_deck>

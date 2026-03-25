@@ -1,7 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <cockatrice_deck version="1">
+    <lastLoadedTimestamp>Sun Mar 22 19:02:13 2026</lastLoadedTimestamp>
     <deckname></deckname>
+    <bannerCard providerId=""></bannerCard>
     <comments></comments>
+    <tags/>
     <zone name="main">
         <card number="1" name="Idol of Oblivion"/>
         <card number="1" name="Shamanic Revelation"/>

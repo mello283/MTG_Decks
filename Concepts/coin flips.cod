@@ -1,7 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <cockatrice_deck version="1">
+    <lastLoadedTimestamp>Sun Mar 22 19:21:19 2026</lastLoadedTimestamp>
     <deckname></deckname>
+    <bannerCard providerId=""></bannerCard>
     <comments></comments>
+    <tags/>
     <zone name="main">
         <card number="1" name="Zndrsplt, Eye of Wisdom"/>
         <card number="1" name="Okaun, Eye of Chaos"/>
@@ -73,8 +76,8 @@
         <card number="1" name="Expansion // Explosion"/>
         <card number="1" name="Sol Ring"/>
         <card number="1" name="Loxodon Warhammer"/>
-        <card number="1" name="Ensnaring Bridge"/>
         <card number="1" name="Gamble"/>
         <card number="1" name="Thud"/>
+        <card number="1" name="Irencrag Feat" setShortName="PELD" collectorNumber="127p" uuid="7f0189ee-155b-4d64-8a46-68a88ec5f88e"/>
     </zone>
 </cockatrice_deck>

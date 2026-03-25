@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cockatrice_deck version="1">
+    <deckname>Bogles Modern</deckname>
+    <comments>use cantrips to power up small hexproof creatures</comments>
+    <zone name="main">
+        <card number="3" name="Ethereal Armor"/>
+        <card number="3" name="Slippery Bogle"/>
+        <card number="3" name="Gladecover Scout"/>
+        <card number="2" name="Seal of Cleansing"/>
+        <card number="2" name="Swords to Plowshares"/>
+        <card number="4" name="Kor Spiritdancer"/>
+        <card number="2" name="Daybreak Coronet"/>
+        <card number="2" name="Light-Paws, Emperor's Voice"/>
+        <card number="2" name="Rancor"/>
+        <card number="5" name="Forest"/>
+        <card number="10" name="Plains"/>
+        <card number="4" name="Branchloft Pathway"/>
+        <card number="2" name="Spider Umbra"/>
+        <card number="2" name="Cartouche of Solidarity"/>
+        <card number="2" name="Spirit Mantle"/>
+        <card number="2" name="Gift of Orzhova"/>
+        <card number="2" name="Unflinching Courage"/>
+        <card number="2" name="Unquestioned Authority"/>
+        <card number="2" name="Ghostly Prison"/>
+        <card number="4" name="Sram, Senior Edificer"/>
+    </zone>
+    <zone name="side">
+        <card number="2" name="Leyline of Sanctity"/>
+        <card number="2" name="Tormod's Crypt"/>
+        <card number="2" name="Path to Exile"/>
+        <card number="2" name="Guttural Response"/>
+        <card number="2" name="Suppression Field"/>
+        <card number="2" name="Loxodon Smiter"/>
+        <card number="2" name="Tajuru Preserver"/>
+    </zone>
+</cockatrice_deck>
